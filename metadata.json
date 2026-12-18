@@ -1,0 +1,6 @@
+{
+  "name": "BTC Pulse Desk",
+  "description": "เว็บแอปพลิเคชันเทรด Bitcoin พร้อมวิเคราะห์แนวโน้มกราฟและคำนวณจุดเข้าซื้อ-ขายที่ทำกำไรสูงสุดในแต่ละวัน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
